@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay-Mex-investment</title>
+<meta name="description" content="Pay Mex — Semantic Financial Operating System. Investment memo, whitepaper técnico, modelo financiero, demo, deck, data room y plan de validación de 90 días.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="css/site.css">
+  <script src="n4/orquestacion-n4.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#memo" aria-label="Pay Mex — inicio"><img src="assets/paymex-wordmark.png" alt="PAYMEX BTC" width="156" height="22"></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#memo">Memo</a>
+      <a href="#arquitectura">Arquitectura</a>
+      <a href="#demo">Demo</a>
+      <a href="#modelo">Modelo financiero</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#deck">Deck</a>
+      <a href="#dataroom">Data room</a>
+      <a href="#plan">Plan 90 días</a>
+      <a href="#comite">Comité</a>
+    </nav>
+  </div>
+</header>
+
+<orquestacion-n4 sitio="Pay Mex Investment" modulo="Memo, whitepaper, demo y data room" style="display:block;min-height:100svh;background:#0c0b12"></orquestacion-n4>
+<main>
+
+<!-- ================================================================ MEMO -->
+<section class="view" id="view-memo" aria-labelledby="memo-h">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Investment memo · 14 de diciembre de 2026 · Confidencial</div>
+      <h1 id="memo-h">Pay Mex — Semantic Financial Operating System</h1>
+      <p class="lede">Una capa de orquestación que convierte la información dispersa de una PyME —bancos, CFDI, ERP, proveedores y logística— en un contexto operativo verificable, y coordina tareas de tesorería y comercio transfronterizo mediante agentes especializados con permisos, evidencia y supervisión humana.</p>
+      <div class="legend-row" aria-label="Leyenda de evidencia">
+        <span class="tag t-val">VALIDADO</span>
+        <span class="tag t-rep">REPORTADO POR EL EQUIPO</span>
+        <span class="tag t-hip">HIPÓTESIS</span>
+        <span class="tag t-sup">SUPUESTO</span>
+        <span class="tag t-sim">SIMULACIÓN</span>
+        <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span>
+      </div>
+    </div>
+    <div class="hero-mark"><img src="assets/paymex-icon.png" alt="" width="240" height="322"></div>
+  </div>
+
+  <div class="callout warn">
+    <strong>Estado de la evidencia a la fecha.</strong> Ninguna afirmación de este memo está etiquetada como <span class="tag t-val">VALIDADO</span>: el equipo no ha entregado aún documentos auditables. El único dato de tracción es <strong>52 usuarios activos</strong> <span class="tag t-rep">REPORTADO POR EL EQUIPO</span>, sujeto a auditoría del tracker. Ingresos, clientes de pago y retención figuran como <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span>.
+  </div>
+
+  <h2>1. Resumen ejecutivo</h2>
+  <div class="grid g2">
+    <div class="card"><h4>Problema estructural</h4><p class="mb0">Las PyMEs operan con información fragmentada entre bancos, hojas de cálculo, ERP, facturas, proveedores y operadores logísticos. No ven su situación económica completa, no anticipan necesidades de caja y ejecutan procesos sin coordinación. <span class="tag t-hip">HIPÓTESIS</span></p></div>
+    <div class="card"><h4>Urgencia y frecuencia</h4><p class="mb0">Para un importador, cada pago a proveedor extranjero combina documentos, tipo de cambio, saldo en varias cuentas y conciliación. Ocurre cada semana. El error cuesta dinero y el retraso, relación con el proveedor. <span class="tag t-hip">HIPÓTESIS</span></p></div>
+    <div class="card"><h4>Cliente inicial</h4><p class="mb0">Importadores y distribuidores mexicanos que pagan a proveedores internacionales en USD, con 2+ cuentas bancarias y un ERP o facturación electrónica. Un segmento, no todas las PyMEs. <span class="tag t-hip">HIPÓTESIS</span></p></div>
+    <div class="card"><h4>Primer producto vendible</h4><p class="mb0">“Pago a proveedor internacional verificado”: ingesta de OC/PI/BL/estados de cuenta, conciliación, proyección de caja de 13 semanas y orden de pago preparada para aprobación humana, ejecutada por un proveedor autorizado. <span class="tag t-hip">HIPÓTESIS</span></p></div>
+    <div class="card"><h4>Evidencia hoy</h4><p class="mb0">52 usuarios activos <span class="tag t-rep">REPORTADO POR EL EQUIPO</span>. Usuarios únicos, organizaciones, pagos, retención e ingresos <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span>.</p></div>
+    <div class="card"><h4>Tecnología propia</h4><p class="mb0">Arquitectura de orquestación semántica recursiva de Kiilonova (grafo de contexto, planificador recursivo, malla de agentes, validación independiente). Titularidad de la IP entre Kiilonova y Pay Mex <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span>.</p></div>
+    <div class="card"><h4>Diferencia frente a SaaS y agentes genéricos</h4><p class="mb0">Un SaaS registra datos; un agente genérico responde sin contexto ni límites. Pay Mex interpreta relaciones entre documentos, cuentas y obligaciones, descompone objetivos en tareas acotadas y no da por terminado nada sin un validador independiente y evidencia ligada. <span class="tag t-hip">HIPÓTESIS</span></p></div>
+    <div class="card"><h4>Cómo gana dinero</h4><p class="mb0">Suscripción SaaS por organización y módulo, implementación, y tarifas por volumen de procesamiento. Ingresos transaccionales solo vía proveedores autorizados y tras análisis regulatorio. El GMV nunca se cuenta como ingreso. <span class="tag t-sup">SUPUESTO</span></p></div>
+    <div class="card"><h4>Qué demostrar en 12–18 meses</h4><ul class="mb0"><li>Organizaciones de pago y retención por cohortes</li><li>Coste por flujo completado y margen bruto</li><li>CAC payback &lt; 12 meses en un canal</li><li>Cero acciones financieras sin aprobación; auditoría de seguridad</li><li>IP y perímetro regulatorio documentados</li></ul></div>
+    <div class="card"><h4>Por qué México</h4><p class="mb0">Facturación electrónica obligatoria (CFDI) que estructura datos fiscales; alta exposición de importadores al tipo de cambio USD/MXN; y comercio intenso con EE. UU. y Asia. Tamaño del segmento <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span>.</p></div>
+    <div class="card"><h4>Expansión</h4><p class="mb0">Colombia, Brasil y empresas hispanas en EE. UU. solo tras validar retención y economía unitaria en México. La arquitectura es configurable por país; los flujos regulatorios, fiscales y de pagos no son portables de forma automática.</p></div>
+    <div class="card"><h4>Riesgos que invalidan la tesis</h4><ul class="mb0"><li>Las PyMEs no pagan por coordinación</li><li>La actividad requiere licencia financiera propia</li><li>La IP no pertenece a la entidad invertida</li><li>Los 52 usuarios no muestran uso recurrente</li></ul></div>
+  </div>
+
+  <h2>2. Qué es y qué no es Pay Mex</h2>
+  <p class="narrow">Pay Mex <strong>no</strong> es un banco, aseguradora, cámara de compensación, custodio de fondos ni institución de tecnología financiera autorizada. Tampoco es un chatbot ni un agregador de pagos. Es software que interpreta, prepara y verifica; la ejecución financiera la realizan terceros autorizados bajo mandato del cliente.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Perímetro</th><th>Funciones</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Directo (software)</strong></td><td>Ingesta y procedencia de documentos; interpretación semántica; grafo de contexto; conciliación asistida; proyección de caja; preparación de órdenes; registro de evidencia y auditoría.</td><td><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span> por módulo</td></tr>
+        <tr><td><strong>Coordinado vía terceros autorizados</strong></td><td>Transferencias y pagos internacionales; conversión cambiaria; custodia; crédito; coberturas; seguros; despacho aduanal y logística.</td><td><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span> contratos con proveedores</td></tr>
+        <tr><td><strong>En desarrollo</strong></td><td>Orquestación recursiva Nivel 4; autoevolución gobernada; motor de políticas y conectores en Rust; portal de proveedores.</td><td><span class="tag t-hip">HIPÓTESIS</span> roadmap</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3. Contradicciones e inconsistencias detectadas</h2>
+  <p class="narrow">Un comité las encontrará en la primera hora. Conviene resolverlas antes del primer envío.</p>
+  <div class="grid g2">
+    <div class="card"><h4>Marca “PAYMEX BTC” vs. tesis de tesorería</h4><p class="mb0">El logotipo dice <strong>BTC</strong>; el memo no menciona Bitcoin ni activos virtuales. En México existen restricciones regulatorias a las operaciones con activos virtuales de entidades financieras. Definir si BTC es una línea de producto, un legado o un error de marca, y obtener opinión legal. <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></p></div>
+    <div class="card"><h4>Kiilonova vs. Pay Mex</h4><p class="mb0">La tesis atribuye la arquitectura a Kiilonova y el producto a Pay Mex. Si la IP vive en Kiilonova, el inversionista compra distribución sin tecnología. Se requiere cesión o licencia exclusiva documentada. <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></p></div>
+    <div class="card"><h4>“Validados manualmente” vs. “sujetos a auditoría”</h4><p class="mb0">Los 52 usuarios se describen como validados por un tracker manual, sin export de eventos. Para un VC eso equivale a dato reportado, no validado. <span class="tag t-rep">REPORTADO POR EL EQUIPO</span></p></div>
+    <div class="card"><h4>Autonomía Nivel 4 vs. aprobación humana</h4><p class="mb0">“Nivel 4” es una taxonomía interna, no una certificación. Cualquier acción financiera sigue requiriendo aprobación humana, por lo que el valor debe medirse en tiempo ahorrado y errores evitados, no en autonomía.</p></div>
+    <div class="card"><h4>Migración a Rust sin benchmark</h4><p class="mb0">Se propone financiar migración a Rust en Seed sin perfilado que muestre cuellos de botella. Para una empresa sin ingresos verificados, la prioridad es la repetibilidad comercial.</p></div>
+    <div class="card"><h4>“Distribución propia” sin datos</h4><p class="mb0">La capa de distribución supone una operación comercial existente. Falta: número de cuentas, canal, contratos y pipeline. <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></p></div>
+  </div>
+
+  <h2>4. Ventaja competitiva defendible</h2>
+  <p class="narrow">No es un monopolio ni una barrera de exclusión. Es una ventaja acumulativa que se construye flujo a flujo y que debe demostrarse.</p>
+  <div class="grid g3">
+    <div class="card"><h4>1 · Contexto semántico</h4><p class="mb0">Relaciones entre facturas, órdenes, pagos, proveedores, entregas, cuentas y obligaciones, no solo registros.</p></div>
+    <div class="card"><h4>2 · Orquestación recursiva</h4><p class="mb0">Objetivos convertidos en tareas acotadas con agentes especializados, límites y evidencia.</p></div>
+    <div class="card"><h4>3 · Integraciones</h4><p class="mb0">Conectores con bancos, ERP, facturación y logística, siempre con autorización y contrato.</p></div>
+    <div class="card"><h4>4 · Distribución</h4><p class="mb0">Acceso a empresas importadoras vía operación comercial y alianzas. <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></p></div>
+    <div class="card"><h4>5 · Gobernanza</h4><p class="mb0">Permisos, trazabilidad, privacidad, evaluación independiente, auditoría y control de cambios.</p></div>
+    <div class="card"><h4>6 · Economía de aprendizaje</h4><p class="mb0">Mejoras reutilizables de software y reglas, sin compartir datos confidenciales entre clientes.</p></div>
+  </div>
+  <div class="grid g3" style="margin-top:16px">
+    <div class="card"><h4>Efectos de red</h4><p class="mb0">Solo existen si la mejora proviene de patrones agregados, anonimizados o conocimiento general permitido, con base contractual. Los datos de un cliente no benefician a otro por defecto. Un portal de proveedores compartido bajo consentimiento podría generar efecto de red real. <span class="tag t-hip">HIPÓTESIS</span></p></div>
+    <div class="card"><h4>Costes de cambio</h4><p class="mb0">Provienen de integraciones, historial, procesos y confianza. Se acompañan de exportabilidad de datos, portabilidad y contratos transparentes. Sin dependencia abusiva.</p></div>
+    <div class="card"><h4>Economías de escala</h4><p class="mb0">El coste marginal no tiende a cero: inferencia, soporte, onboarding, integraciones y cumplimiento crecen con cada cliente. El modelo financiero los trata por separado.</p></div>
+  </div>
+
+  <h2>5. Tracción: 52 usuarios activos</h2>
+  <div class="grid g4">
+    <div class="kpi"><div class="k-label"><span>Usuarios activos</span></div><div class="k-value">52</div><div class="k-sub"><span class="tag t-rep">REPORTADO POR EL EQUIPO</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Organizaciones activas</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Usuarios de pago</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Ingresos cobrados</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+  </div>
+  <p class="narrow" style="margin-top:16px">“52 usuarios activos reportados por el equipo y sujetos a auditoría del tracker.” No equivale a 52 clientes de pago, 52 empresas, 52 usuarios diarios, 52 usuarios retenidos, product-market fit ni ingresos recurrentes.</p>
+  <p class="narrow"><strong>Definición propuesta de usuario activo:</strong> persona única que realiza al menos una acción de valor definida (p. ej., cargar un documento conciliado, aprobar una orden, consultar una proyección de caja) durante el periodo. Un login no es una acción de valor.</p>
+  <h3>Evidencia solicitada por usuario</h3>
+  <div class="table-wrap">
+    <table class="dense">
+      <thead><tr><th>Campo</th><th>Para qué sirve</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td>Identificador seudonimizado</td><td>Contar personas únicas sin exponer datos personales</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Fecha de alta · última actividad</td><td>Cohortes y retención D7/D30/D60/D90</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Eventos realizados (con fecha)</td><td>Separar actividad significativa de login pasivo</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Frecuencia semanal y mensual</td><td>WAU, MAU, DAU</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Rol · organización · cohorte</td><td>Empresas activas y concentración</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Consentimiento y base de tratamiento</td><td>Cumplimiento de privacidad</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Estado de pago · tipo de uso</td><td>Pago / prueba / interno</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small muted" style="margin-top:10px">Cuando llegue el export se reportarán por separado: registrados, activados, WAU, MAU, DAU, empresas activas, usuarios de pago, de prueba e internos; activación, retención D7–D90, tiempo hasta el primer valor y conversión de prueba a pago. Ver <a href="#demo">dashboard de cohortes</a>.</p>
+
+  <h2>6. Product-channel fit: de 52 a 5,000 usuarios</h2>
+  <div class="grid g4">
+    <div class="card"><h4>0 → 100</h4><p class="mb0">Venta liderada por fundadores, entrevistas, onboarding manual, observación de sesiones y pilotos pagados. Cada aprendizaje documentado.</p></div>
+    <div class="card"><h4>100 → 500</h4><p class="mb0">Paquete repetible, onboarding guiado, integraciones estándar, casos de éxito verificables y referidos.</p></div>
+    <div class="card"><h4>500 → 1,500</h4><p class="mb0">B2B2B con despachos contables, consultores ERP, cámaras empresariales, operadores logísticos y proveedores autorizados.</p></div>
+    <div class="card"><h4>1,500 → 5,000</h4><p class="mb0">Producto que se propaga: invitaciones entre empresas, portal de proveedores, conciliación compartida bajo consentimiento, APIs y customer success.</p></div>
+  </div>
+  <p class="small muted" style="margin-top:10px">El modelo financiero limita las altas mensuales con una capacidad máxima de onboarding: el crecimiento no supera la capacidad de soporte, infraestructura y cumplimiento.</p>
+
+  <h2>7. Monetización y unit economics</h2>
+  <div class="grid g2">
+    <div class="card">
+      <h4>Modelo híbrido</h4>
+      <ol class="mb0">
+        <li>Suscripción SaaS por organización o módulo</li>
+        <li>Tarifas de implementación</li>
+        <li>Licencias enterprise</li>
+        <li>Tarifas por volumen de procesamiento</li>
+        <li>Comisión comercial por sourcing, con contrato</li>
+        <li>Coordinación documental y logística</li>
+        <li>Analítica premium</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h4>Hipótesis iniciales (no observadas)</h4>
+      <ul class="mb0">
+        <li>CAC B2B PyME: USD 200–800 <span class="tag t-sup">SUPUESTO</span></li>
+        <li>LTV/CAC objetivo ≥ 3x <span class="tag t-sup">SUPUESTO</span></li>
+        <li>CAC payback objetivo &lt; 12 meses <span class="tag t-sup">SUPUESTO</span></li>
+        <li>Margen bruto SaaS maduro 70–85%, sujeto al coste real de IA, soporte e integraciones <span class="tag t-sup">SUPUESTO</span></li>
+        <li>NDR &gt; 110% cuando exista base para medirlo <span class="tag t-sup">SUPUESTO</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout">SaaS e ingresos transaccionales se modelan por separado. El importe de una transferencia nunca es ingreso: solo el take rate neto. Cualquier comisión financiera, custodia, intermediación, spread, crédito, seguro o ejecución depende del análisis regulatorio y de la estructura de proveedores autorizados. <a href="#modelo">Abrir el modelo financiero →</a></div>
+
+  <h2>8. Financiamiento</h2>
+  <p class="narrow">El memo no asume cuánto capital busca levantar el fundador. El importe es un campo editable en el <a href="#modelo">modelo</a>, que calcula la necesidad de capital por escenario.</p>
+  <div class="grid g3">
+    <div class="card"><h4>Pre-seed</h4><p class="mb0">Validación del problema, producto inicial, seguridad, conectores, pilotos y primeras contrataciones.</p></div>
+    <div class="card"><h4>Seed</h4><p class="mb0">Repetibilidad comercial, integraciones, customer success, cumplimiento, observabilidad, migración selectiva a Rust con benchmark y expansión controlada.</p></div>
+    <div class="card"><h4>Serie A — solo con</h4><p class="mb0">Ingresos verificables, retención por cohortes, margen bruto, CAC payback, concentración controlada, pipeline documentado, auditoría de seguridad, gobierno corporativo, cumplimiento y economía unitaria positiva.</p></div>
+  </div>
+
+  <h2>9. Estructura corporativa e IP</h2>
+  <p class="narrow">Evaluar con abogados de México y EE. UU. si conviene una Delaware C-Corp matriz con subsidiaria operativa mexicana. No es un requisito universal. La matriz solo debe poseer la IP si la transferencia es válida, documentada, revisada fiscalmente (incluidos precios de transferencia) y compatible con derechos de terceros. Checklist completo en el <a href="#dataroom">data room</a>.</p>
+
+  <h2>10. Seguridad y riesgo</h2>
+  <p class="narrow">Aislamiento multi-tenant; cifrado en tránsito y reposo; gestión de secretos; RBAC/ABAC; MFA; registro de auditoría; minimización, retención y eliminación de datos; backups; pentest; gestión de vulnerabilidades; respuesta a incidentes; evaluación de proveedores; defensas contra prompt injection y exfiltración; herramientas limitadas por agente; separación demo/producción. <strong>Ningún agente cambia beneficiarios, libera fondos, crea créditos, compra instrumentos ni contrata pólizas sin controles y autorizaciones.</strong></p>
+
+  <h2>11. Mensaje para el inversionista</h2>
+  <div class="card dark">
+    <p>Pay Mex no pretende añadir otro chatbot a la operación de las PyMEs. Busca construir una capa de inteligencia operativa que entienda la relación entre documentos, cuentas, órdenes, proveedores, pagos y obligaciones, y que coordine tareas mediante agentes especializados, recursivos y verificables.</p>
+    <p>Kiilonova aporta la arquitectura semántica y la gobernanza de agentes. Pay Mex aporta el producto, la distribución y los casos de uso en tesorería y comercio transfronterizo.</p>
+    <p>Nuestra hipótesis es que la siguiente generación de software financiero no será solo un sistema donde el usuario captura datos y consulta reportes, sino una infraestructura que interpreta el contexto, propone planes, coordina procesos y verifica resultados, con control humano sobre las decisiones sensibles.</p>
+    <p>El punto de partida son 52 usuarios activos reportados por el equipo, cuya frecuencia, retención, organizaciones y conversión a pago deben documentarse con evidencia. La siguiente etapa consiste en demostrar repetición de uso, disposición a pagar, economía unitaria y seguridad.</p>
+    <p class="mb0"><strong>No pedimos financiar una promesa de autonomía ilimitada. Proponemos financiar hitos verificables para convertir una arquitectura tecnológica en un producto repetible, rentable y escalable.</strong></p>
+  </div>
+</section>
+
+<!-- ================================================================ ARQUITECTURA -->
+<section class="view" id="view-arquitectura" aria-labelledby="arq-h">
+  <div class="eyebrow">Technical whitepaper</div>
+  <h1 id="arq-h">Orquestación semántica recursiva de agentes autoevolutivos</h1>
+  <p class="lede">Una arquitectura de software que recibe información heterogénea y autorizada, la interpreta en el contexto de una empresa, descompone objetivos en subproblemas acotados, los asigna a agentes especializados, verifica resultados con validadores independientes y escala a una persona cuando el riesgo lo exige.</p>
+
+  <h2>1. Definición operativa en 11 pasos</h2>
+  <div class="grid g2">
+    <ol class="card mb0" style="padding-left:2.2em">
+      <li>Recibe información heterogénea y autorizada</li>
+      <li>Interpreta su significado en el contexto de la empresa</li>
+      <li>Construye una representación semántica de entidades, eventos, relaciones, obligaciones y restricciones</li>
+      <li>Identifica un objetivo operativo</li>
+      <li>Descompone el objetivo recursivamente en subproblemas</li>
+      <li>Asigna cada subproblema a un agente o herramienta</li>
+    </ol>
+    <ol class="card mb0" start="7" style="padding-left:2.2em">
+      <li>Ejecuta tareas en entornos controlados</li>
+      <li>Verifica resultados con validadores independientes</li>
+      <li>Escala a una persona cuando la confianza, el permiso o el riesgo lo exigen</li>
+      <li>Registra evidencia, decisiones, versiones y resultados</li>
+      <li>Usa la retroalimentación autorizada para mejorar políticas, herramientas y estrategias</li>
+    </ol>
+  </div>
+  <p class="narrow" style="margin-top:12px">Ningún agente se reescribe libremente en producción. La autoevolución ocurre mediante un ciclo gobernado de observación, hipótesis, evaluación, aprobación, despliegue gradual y rollback.</p>
+
+  <h2>2. Mapa de arquitectura por capas</h2>
+  <div class="arch">
+    <div class="layer-list" id="layer-list"></div>
+    <div id="layer-detail"></div>
+  </div>
+
+  <h2>3. Contrato de una tarea en el planificador</h2>
+  <div class="grid g2">
+    <div class="card">
+      <p class="small muted mt0">Cada nodo del árbol se representa así. La recursión termina por aceptación, profundidad máxima, presupuesto o plazo.</p>
+<pre class="mono small" style="margin:0;white-space:pre-wrap">task {
+  id, parent_id, depth            // depth ≤ max_depth
+  goal, inputs[], outputs_schema
+  dependencies[], constraints[]
+  agent, allowed_tools[]          // manifiesto de permisos
+  budget_usd, deadline, risk      // risk ∈ {bajo, medio, alto}
+  acceptance_criteria[]           // verificables por validador
+  evidence[]                      // punteros a documento/API/evento
+  status ∈ {planned, running, validated,
+            escalated, aborted, done}
+}</pre>
+    </div>
+    <div class="card">
+      <h4>Reglas del planificador</h4>
+      <ul class="mb0">
+        <li>Divide una tarea solo si su criterio de aceptación no es verificable directamente</li>
+        <li>Rechaza subtareas idénticas a un ancestro (evita ciclos)</li>
+        <li>Rechaza delegaciones que no reducen el problema</li>
+        <li>Suma el presupuesto de los hijos al del padre; aborta y escala al exceder</li>
+        <li>Riesgo alto ⇒ nodo de aprobación humana obligatorio antes de ejecutar</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>4. Qué significa “autoevolutivo”</h2>
+  <p class="narrow">Capacidad del sistema de mejorar su desempeño de forma controlada. Nunca modificación libre, nunca aprendizaje indistinto de todos los clientes, nunca garantía de resultados correctos.</p>
+  <div class="table-wrap">
+    <table class="dense">
+      <thead><tr><th>#</th><th>Etapa</th><th>Artefacto verificable</th><th>Quién decide</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Detección de errores recurrentes</td><td>Consulta sobre el registro de evidencia</td><td>Sistema</td></tr>
+        <tr><td>2</td><td>Análisis de causa raíz</td><td>Informe con casos enlazados</td><td>Sistema + ingeniería</td></tr>
+        <tr><td>3</td><td>Necesidad de nuevo especialista</td><td>Propuesta de agente con manifiesto</td><td>Ingeniería</td></tr>
+        <tr><td>4</td><td>Hipótesis de mejora</td><td>Cambio de regla, prompt o herramienta versionado</td><td>Sistema propone</td></tr>
+        <tr><td>5</td><td>Pruebas</td><td>Casos de prueba nuevos</td><td>Sistema + ingeniería</td></tr>
+        <tr><td>6</td><td>Evaluación offline</td><td>Resultados contra casos históricos autorizados</td><td>Sistema</td></tr>
+        <tr><td>7</td><td>Comparación con versión base</td><td>Diferencia de métricas con intervalo</td><td>Sistema</td></tr>
+        <tr><td>8</td><td>Revisión y aprobación</td><td>Aprobación firmada</td><td><strong>Humano</strong></td></tr>
+        <tr><td>9</td><td>Despliegue canary</td><td>% de tráfico, tenant de prueba</td><td>Sistema</td></tr>
+        <tr><td>10</td><td>Monitoreo</td><td>Métricas por versión</td><td>Sistema</td></tr>
+        <tr><td>11</td><td>Rollback automático</td><td>Umbral de regresión predefinido</td><td>Sistema</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>5. Niveles de autonomía (taxonomía interna)</h2>
+  <div class="callout warn">“Nivel 4” es una taxonomía interna de autonomía y gobernanza de Pay Mex/Kiilonova. No es un estándar externo ni una certificación reconocida. Ningún nivel autoriza por sí solo movimientos de dinero, crédito, trading o contratación de seguros sin aprobaciones, licencias, mandatos y controles.</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Nivel</th><th>Descripción</th><th>Ejemplo en Pay Mex</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">N0</td><td>Extracción o respuesta sin acción</td><td>Leer una PI y extraer monto, moneda y vencimiento</td></tr>
+        <tr><td class="mono">N1</td><td>Recomendación asistida</td><td>Sugerir cuándo pagar según caja proyectada</td></tr>
+        <tr><td class="mono">N2</td><td>Preparación de tareas con aprobación</td><td>Orden de pago preparada que un humano aprueba</td></tr>
+        <tr><td class="mono">N3</td><td>Ejecución acotada bajo políticas y supervisión</td><td>Conciliar automáticamente coincidencias exactas</td></tr>
+        <tr><td class="mono">N4</td><td>Orquestación recursiva multiagente, validación independiente, adaptación controlada y escalamiento por riesgo</td><td>El flujo completo del <a href="#demo">demo</a>, con aprobación humana en el paso financiero</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>6. Métricas técnicas por flujo</h2>
+  <div class="grid g3">
+    <div class="card"><h4>Calidad</h4><ul class="mb0"><li>Exactitud de extracción</li><li>Precisión y recall de clasificación</li><li>Resolución correcta de entidades</li><li>Contradicciones detectadas</li><li>Resultados con evidencia</li><li>Reproducibilidad</li></ul></div>
+    <div class="card"><h4>Control</h4><ul class="mb0"><li>Tasa de abstención</li><li>Tasa de escalamiento humano</li><li>Tasa de éxito de tareas</li><li>Tasa de rollback</li><li>Errores por versión</li></ul></div>
+    <div class="card"><h4>Eficiencia</h4><ul class="mb0"><li>Coste por flujo completado</li><li>Latencia p50, p95, p99</li><li>Consumo de cómputo</li></ul></div>
+  </div>
+  <p class="narrow" style="margin-top:12px"><strong>La métrica principal no es el número de agentes</strong>, sino el valor operativo verificable por flujo: tiempo ahorrado, errores evitados, conciliaciones resueltas, coste reducido y satisfacción del usuario.</p>
+
+  <h2>7. Roadmap técnico</h2>
+  <div class="grid g3">
+    <div class="card"><h4>Fase 1 · Consolidar</h4><ul class="mb0"><li>Documentar el código actual</li><li>Inventariar módulos Python</li><li>Contratos de API</li><li>Formalizar el modelo semántico</li><li>Pruebas de regresión</li><li>Evaluación de agentes</li><li>Métricas de uso y coste</li></ul></div>
+    <div class="card"><h4>Fase 2 · Orquestación gobernada</h4><ul class="mb0"><li>Planificador jerárquico y límites de recursión</li><li>Scheduler y registro de tareas</li><li>Memoria con permisos</li><li>Validadores independientes</li><li>Revisión humana</li><li>Evaluación offline</li><li>Versionado y rollback</li></ul></div>
+    <div class="card"><h4>Fase 3 · Rust selectivo</h4><ul class="mb0"><li>Solo con cuello de botella medido</li><li>Gateways de eventos, validación de esquemas</li><li>Motor de políticas, scheduler, colas</li><li>Conectores críticos, conciliación, auditoría</li><li>Python se mantiene para ciencia de datos, evaluación y experimentación</li></ul></div>
+  </div>
+  <div class="callout">Medir antes y después: throughput, p50/p95/p99, memoria, CPU, errores, coste por operación, estabilidad, tiempo de recuperación y productividad del equipo. Rust aporta seguridad de memoria; no elimina todos los bugs ni garantiza latencia o disponibilidad. La migración no es una reescritura masiva por marketing.</div>
+</section>
+
+<!-- ================================================================ DEMO -->
+<section class="view" id="view-demo" aria-labelledby="demo-h">
+  <div class="callout warn" role="note"><strong>MODO DEMO.</strong> Caso sintético: la empresa, el proveedor, las cuentas, los montos y las referencias son ficticios. Ninguna transferencia real. Ninguna métrica de esta pantalla describe clientes de Pay Mex salvo donde se indica.</div>
+  <div class="eyebrow">Demo web</div>
+  <h1 id="demo-h">Un pago a proveedor internacional, de punta a punta</h1>
+  <p class="lede">Objetivo de una distribuidora sintética: pagar la proforma PI-2291 (USD 48,200) a su proveedor antes del día 9 sin romper su caja mínima.</p>
+
+  <div class="flow-steps" id="demo-steps" aria-label="Pasos del flujo"></div>
+  <div class="btn-row" style="margin-bottom:12px">
+    <button class="btn" id="demo-prev" type="button">← Anterior</button>
+    <button class="btn primary" id="demo-play" type="button">▶ Reproducir</button>
+    <button class="btn" id="demo-next" type="button">Siguiente →</button>
+    <span class="small muted" id="demo-stepname"></span>
+    <span class="tag t-sim" id="demo-layer"></span>
+  </div>
+  <div class="grid g2">
+    <div class="card graph"><h4>Grafo semántico</h4><div id="demo-graph"></div><p class="small muted mb0">Borde rojo: contradicción detectada. Borde negro: entidades activas en el paso.</p></div>
+    <div><div class="log" id="demo-log" aria-live="polite"></div></div>
+  </div>
+
+  <h2>Panel de agentes</h2>
+  <div class="table-wrap">
+    <table class="dense">
+      <thead><tr><th>Agente</th><th>Nivel máx.</th><th>Permisos</th><th>Herramientas</th><th>Se abstiene si…</th></tr></thead>
+      <tbody id="agents-body"></tbody>
+    </table>
+  </div>
+
+  <h2>Métricas de uso</h2>
+  <div class="grid g4">
+    <div class="kpi"><div class="k-label"><span>Usuarios activos</span></div><div class="k-value">52</div><div class="k-sub"><span class="tag t-rep">REPORTADO POR EL EQUIPO</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Registrados</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Activados</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>DAU / WAU / MAU</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Empresas activas</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>De pago / prueba / internos</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Tiempo hasta primer valor</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+    <div class="kpi"><div class="k-label"><span>Coste por flujo</span></div><div class="k-value">—</div><div class="k-sub"><span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></div></div>
+  </div>
+
+  <h2>Dashboard de cohortes</h2>
+  <div class="btn-row" style="margin-bottom:10px">
+    <button class="btn" id="cohort-toggle" type="button" aria-pressed="false">Mostrar ejemplo sintético del formato</button>
+    <span class="small muted" id="cohort-note"></span>
+  </div>
+  <div class="table-wrap" id="cohort-table"></div>
+
+  <div class="grid g2" style="margin-top:8px">
+    <div>
+      <h2>Estado de módulos</h2>
+      <div class="table-wrap">
+        <table class="dense">
+          <thead><tr><th>Módulo</th><th>Fase objetivo</th><th>Estado verificado</th></tr></thead>
+          <tbody id="modules-body"></tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h2>Indicadores de riesgo</h2>
+      <div class="table-wrap">
+        <table class="dense">
+          <thead><tr><th>Riesgo</th><th>Severidad</th><th>Mitigación</th></tr></thead>
+          <tbody id="risks-body"></tbody>
+        </table>
+      </div>
+      <p class="small muted">Severidad: <span class="tag t-hip">HIPÓTESIS</span> del análisis, no medición.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ MODELO -->
+<section class="view" id="view-modelo" aria-labelledby="mod-h">
+  <div class="eyebrow">Financial model · 36 meses mensual · 5 años anual</div>
+  <h1 id="mod-h">Simulador financiero</h1>
+  <div class="callout warn"><strong>Todo en esta página es <span class="tag t-sim">SIMULACIÓN</span> sobre <span class="tag t-sup">SUPUESTO</span>s editables.</strong> No hay datos contables: el ingreso histórico es <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span> y el modelo parte de 0 organizaciones de pago. Las rondas están en 0 por defecto: el modelo no asume cuánto capital se busca. La valoración no se calcula como ARR × múltiplo.</div>
+
+  <div class="btn-row" style="margin:14px 0">
+    <button class="btn" type="button" data-scenario="A">A · Conservador</button>
+    <button class="btn" type="button" data-scenario="B">B · Base</button>
+    <button class="btn" type="button" data-scenario="C">C · Acelerado</button>
+    <span class="small muted" id="fin-scn-label"></span>
+    <span style="flex:1"></span>
+    <button class="btn" type="button" id="fin-csv">Exportar CSV (60 meses)</button>
+  </div>
+
+  <div class="grid g4" id="fin-kpis"></div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h4>Ingresos y EBITDA mensual</h4><div id="chart-rev"></div><div class="legend-row" id="chart-rev-legend"></div></div>
+    <div class="card"><h4>Caja y flujo de caja libre</h4><div id="chart-cash"></div><div class="legend-row" id="chart-cash-legend"></div></div>
+  </div>
+
+  <h2>Supuestos</h2>
+  <p class="small muted">Cambiar cualquier valor convierte el escenario en personalizado. Cobros con retraso según DSO e impagos; pagos según DPO; impuestos solo sobre EBITDA positivo tras pérdidas acumuladas. EBITDA ≠ caja. LTV limitado al horizonte de 60 meses.</p>
+  <div id="fin-inputs"></div>
+
+  <h2>Modelo mensual (36 meses)</h2>
+  <div class="table-wrap" id="fin-monthly"></div>
+
+  <h2>Modelo anual (5 años)</h2>
+  <div class="table-wrap" id="fin-annual"></div>
+
+  <h2>Uso de fondos</h2>
+  <div class="grid g2">
+    <div>
+      <div class="field" style="max-width:320px;margin-bottom:12px">
+        <label for="uof-amount">Importe de la ronda (USD) — definido por el fundador</label>
+        <input id="uof-amount" type="number" min="0" step="1000" placeholder="p. ej. 500000">
+      </div>
+      <div class="table-wrap">
+        <table class="dense">
+          <thead><tr><th>Destino</th><th class="num">%</th><th class="num">Importe</th></tr></thead>
+          <tbody id="uof-body"></tbody>
+        </table>
+      </div>
+      <p id="uof-total" class="small muted" style="margin-top:8px"></p>
+    </div>
+    <div class="card">
+      <h4>Hitos que desbloquea cada tramo <span class="tag t-hip">HIPÓTESIS</span></h4>
+      <p class="small"><strong>Tramo 1 (0–6 meses):</strong> IP cedida y perímetro legal documentado; tracker auditado; 3+ pilotos pagados; coste por flujo instrumentado.</p>
+      <p class="small"><strong>Tramo 2 (6–12 meses):</strong> 20+ organizaciones de pago; retención D90 medida por cohortes; pentest sin hallazgos críticos; contrato con al menos un proveedor de pagos autorizado.</p>
+      <p class="small mb0"><strong>Tramo 3 (12–18 meses):</strong> un canal con CAC payback &lt; 12 meses; margen bruto medido; ningún cliente &gt; 15% del ingreso; preparación de Serie A.</p>
+      <p class="small muted mb0" style="margin-top:10px">La financiación adicional depende de resultados, condiciones de mercado y decisión del inversionista. No se plantea capital ilimitado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ MERCADO -->
+<section class="view" id="view-mercado" aria-labelledby="mer-h">
+  <div class="eyebrow">Hipótesis de mercado y competencia</div>
+  <h1 id="mer-h">Un segmento primero, con método antes que cifras</h1>
+  <div class="callout warn">No se presenta TAM, SAM ni SOM. Las cifras se construirán de abajo hacia arriba con fuentes citadas y fecha. Hasta entonces: <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span>.</div>
+
+  <h2>Método de dimensionamiento</h2>
+  <div class="grid g3">
+    <div class="card"><h4>1 · Universo</h4><p class="mb0">Empresas por tamaño y actividad (directorio estadístico nacional de unidades económicas, censos económicos) cruzadas con padrón de importadores y estadística de comercio exterior.</p></div>
+    <div class="card"><h4>2 · Segmento objetivo</h4><p class="mb0">Filtrar: 10–250 empleados, importación recurrente, 2+ cuentas bancarias, facturación electrónica activa. Validar el filtro con entrevistas.</p></div>
+    <div class="card"><h4>3 · Valor</h4><p class="mb0">SAM = empresas del segmento × ARPA anual observada en pilotos. SOM = SAM × penetración alcanzable con la capacidad de onboarding del plan.</p></div>
+  </div>
+  <p class="small muted" style="margin-top:10px">Cada cifra debe llevar fuente, fecha de consulta y responsable.</p>
+
+  <h2>Segmentos candidatos</h2>
+  <div class="table-wrap">
+    <table class="dense">
+      <thead><tr><th>Segmento</th><th>Frecuencia del dolor</th><th>Capacidad de pago</th><th>Ciclo de venta</th><th>Requisitos regulatorios</th><th>Tamaño</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Importadores y distribuidores</strong></td><td>Semanal <span class="tag t-hip">HIP</span></td><td>Media–alta <span class="tag t-hip">HIP</span></td><td>4–8 semanas <span class="tag t-hip">HIP</span></td><td>Pagos internacionales vía terceros; comercio exterior</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Compradores a proveedores internacionales</td><td>Mensual <span class="tag t-hip">HIP</span></td><td>Media <span class="tag t-hip">HIP</span></td><td>4–8 semanas <span class="tag t-hip">HIP</span></td><td>FX y pagos vía terceros</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Comercializadoras</td><td>Semanal <span class="tag t-hip">HIP</span></td><td>Media <span class="tag t-hip">HIP</span></td><td>2–6 semanas <span class="tag t-hip">HIP</span></td><td>Conciliación fiscal</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>PyMEs multicuenta y multisistema</td><td>Diaria <span class="tag t-hip">HIP</span></td><td>Variable <span class="tag t-hip">HIP</span></td><td>Variable</td><td>Privacidad, acceso a datos bancarios</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+        <tr><td>Tesorería y conciliación recurrentes</td><td>Diaria <span class="tag t-hip">HIP</span></td><td>Media–alta <span class="tag t-hip">HIP</span></td><td>6–12 semanas <span class="tag t-hip">HIP</span></td><td>Privacidad; auditoría</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small muted" style="margin-top:8px">Coste actual del problema, disposición a pagar y competidores por segmento: se obtienen de las 25 entrevistas del <a href="#plan">plan de 90 días</a>.</p>
+
+  <h2>Mapa competitivo</h2>
+  <p class="narrow">No se declara que Pay Mex sea único sin investigación competitiva. La tabla compara categorías, no empresas, y su valoración es <span class="tag t-hip">HIPÓTESIS</span> a contrastar con análisis de producto por competidor directo, indirecto y sustituto.</p>
+  <div class="table-wrap">
+    <table class="dense">
+      <thead><tr><th>Categoría</th><th>Tipo</th><th>Profundidad semántica</th><th>Orquestación multiagente</th><th>Verificabilidad</th><th>Integraciones</th><th>Verticalización importador</th><th>Implementación</th></tr></thead>
+      <tbody>
+        <tr><td>Bancos digitales</td><td>Indirecto</td><td>Baja</td><td>No</td><td>Alta (propia)</td><td>Solo sus cuentas</td><td>Baja</td><td>Inmediata</td></tr>
+        <tr><td>Plataformas de pagos</td><td>Indirecto</td><td>Baja</td><td>No</td><td>Alta</td><td>Media</td><td>Media</td><td>Rápida</td></tr>
+        <tr><td>Software de tesorería</td><td>Directo</td><td>Media</td><td>No</td><td>Media</td><td>Alta</td><td>Baja</td><td>Lenta</td></tr>
+        <tr><td>ERP</td><td>Sustituto</td><td>Media</td><td>No</td><td>Media</td><td>Alta</td><td>Media</td><td>Lenta</td></tr>
+        <tr><td>Comercio transfronterizo</td><td>Directo</td><td>Media</td><td>No</td><td>Media</td><td>Media</td><td>Alta</td><td>Media</td></tr>
+        <tr><td>RPA</td><td>Sustituto</td><td>Baja</td><td>Parcial</td><td>Baja</td><td>Alta</td><td>Baja</td><td>Media</td></tr>
+        <tr><td>Agentes IA horizontales</td><td>Sustituto</td><td>Media</td><td>Sí</td><td>Baja</td><td>Media</td><td>Baja</td><td>Rápida</td></tr>
+        <tr><td>Conciliación</td><td>Directo</td><td>Media</td><td>No</td><td>Alta</td><td>Media</td><td>Baja</td><td>Media</td></tr>
+        <tr><td>Gestión documental</td><td>Indirecto</td><td>Media</td><td>No</td><td>Media</td><td>Media</td><td>Baja</td><td>Media</td></tr>
+        <tr style="background:var(--accent-soft)"><td><strong>Pay Mex (objetivo)</strong></td><td>—</td><td>Alta</td><td>Sí, gobernada</td><td>Alta</td><td>En construcción</td><td>Alta</td><td><span class="tag t-pen">PENDIENTE</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small muted" style="margin-top:8px">Coste total y cobertura geográfica: pendientes de la investigación por competidor.</p>
+</section>
+
+<!-- ================================================================ DECK -->
+<section class="view" id="view-deck" aria-labelledby="deck-h">
+  <div class="eyebrow">VC deck · 10 diapositivas · ← → para navegar</div>
+  <h1 id="deck-h" style="font-size:24px">Presentación para comité</h1>
+  <div class="deck-stage">
+    <div class="slide dark">
+      <h2>Pay Mex: la capa que entiende y coordina la operación financiera de la PyME</h2>
+      <div class="s-body"><div class="big">Interpretar. Planear. Coordinar. Verificar.</div><p>Software de orquestación semántica para tesorería y comercio transfronterizo. No es banco, ni custodio, ni chatbot.</p></div>
+      <div class="s-conc">Tesis: la próxima generación de software financiero coordina y verifica, no solo registra.</div>
+    </div>
+    <div class="slide">
+      <h2>El problema: fragmentación operativa y financiera</h2>
+      <div class="s-body"><ul><li>Bancos, CFDI, ERP, hojas de cálculo, proveedores y logística no hablan entre sí</li><li>Sin visión de caja completa ni anticipación de necesidades</li><li>Pagos internacionales con documentos, FX y conciliación manuales</li></ul><p class="small muted">Frecuencia y coste del problema: <span class="tag t-hip">HIPÓTESIS</span>, a cuantificar en 25 entrevistas.</p></div>
+      <div class="s-conc">El dolor existe donde hay pagos recurrentes a proveedores extranjeros.</div>
+    </div>
+    <div class="slide">
+      <h2>Producto y primer caso de uso</h2>
+      <div class="s-body"><p><strong>Pago a proveedor internacional verificado</strong></p><ul><li>Ingesta de OC, PI, BL y estados de cuenta</li><li>Conciliación y detección de contradicciones</li><li>Proyección de caja de 13 semanas</li><li>Orden preparada → aprobación humana → ejecución por proveedor autorizado</li></ul></div>
+      <div class="s-conc">Un flujo, un segmento, un precio.</div>
+    </div>
+    <div class="slide">
+      <h2>Arquitectura semántica recursiva (Kiilonova)</h2>
+      <div class="s-body"><p>7 capas: ingesta y procedencia · interpretación semántica · memoria y contexto · planificación recursiva · malla de agentes · validación y gobernanza · ejecución y retroalimentación.</p><p>Autoevolución = ciclo gobernado con evaluación offline, aprobación humana, canary y rollback.</p></div>
+      <div class="s-conc">Diferencia: nada se da por hecho sin validador independiente y evidencia ligada.</div>
+    </div>
+    <div class="slide">
+      <h2>Demo del flujo completo</h2>
+      <div class="s-body"><p>9 pasos sobre un caso sintético: ingesta → interpretación → contexto → plan recursivo → agentes → validación → aprobación humana → ejecución y conciliación → evidencia y mejora.</p><p><a href="#demo">Abrir demo interactiva →</a></p></div>
+      <div class="s-conc">El humano aprueba lo irreversible; el sistema hace verificable todo lo demás.</div>
+    </div>
+    <div class="slide">
+      <h2>Evidencia de uso: 52 usuarios reportados</h2>
+      <div class="s-body"><div class="big">52</div><p>usuarios activos <span class="tag t-rep">REPORTADO POR EL EQUIPO</span>, sujetos a auditoría del tracker.</p><p>Organizaciones, pagos, retención e ingresos: <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span>.</p></div>
+      <div class="s-conc">Señal temprana de uso, no product-market fit. Siguiente paso: cohortes y pago.</div>
+    </div>
+    <div class="slide">
+      <h2>Mercado, segmento inicial y competencia</h2>
+      <div class="s-body"><ul><li>Entrada: importadores y distribuidores mexicanos</li><li>Dimensionamiento de abajo hacia arriba, con fuentes: <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></li><li>Un banco ve sus cuentas; un ERP registra; RPA automatiza sin entender; los agentes genéricos no verifican</li></ul></div>
+      <div class="s-conc">Ganar un segmento antes de hablar de todas las PyMEs.</div>
+    </div>
+    <div class="slide">
+      <h2>Modelo de ingresos y unit economics</h2>
+      <div class="s-body"><ul><li>SaaS por organización y módulo + implementación + volumen</li><li>Transaccional solo vía proveedores autorizados; GMV ≠ ingreso</li><li>Objetivos: LTV/CAC ≥ 3x, payback &lt; 12 meses, margen bruto 70–85% <span class="tag t-sup">SUPUESTO</span></li></ul><p><a href="#modelo">Simulador con 3 escenarios →</a></p></div>
+      <div class="s-conc">El coste de inferencia y soporte se mide por flujo desde el día 1.</div>
+    </div>
+    <div class="slide">
+      <h2>Roadmap, equipo, riesgos y cumplimiento</h2>
+      <div class="s-body"><ul><li>Fase 1 consolidar · Fase 2 orquestación gobernada · Fase 3 Rust selectivo con benchmark</li><li>Riesgos mayores: disposición a pagar, perímetro regulatorio, titularidad de IP, marca BTC</li><li>Equipo: organigrama y dedicación <span class="tag t-pen">PENDIENTE DE EVIDENCIA</span></li></ul></div>
+      <div class="s-conc">Cada riesgo tiene un experimento y una fecha en el plan de 90 días.</div>
+    </div>
+    <div class="slide dark">
+      <h2>Ronda, uso de fondos e hitos</h2>
+      <div class="s-body"><p>Importe: definido por el fundador (campo editable en el modelo).</p><ul><li>Tramo 1: IP, perímetro legal, tracker auditado, 3+ pilotos pagados</li><li>Tramo 2: 20+ organizaciones de pago, retención D90, pentest</li><li>Tramo 3: canal con payback &lt; 12 meses, margen bruto medido</li></ul></div>
+      <div class="s-conc">Financiar hitos verificables, no una promesa de autonomía ilimitada.</div>
+    </div>
+    <div class="deck-ctrl">
+      <button class="btn" id="deck-prev" type="button">← Anterior</button>
+      <div class="dots" id="deck-dots"></div>
+      <span class="small muted" id="deck-count"></span>
+      <button class="btn primary" id="deck-next" type="button">Siguiente →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ DATA ROOM -->
+<section class="view" id="view-dataroom" aria-labelledby="dr-h">
+  <div class="eyebrow">Data room checklist</div>
+  <h1 id="dr-h">Evidencia que debe reunir el fundador</h1>
+  <p class="lede">Pulse un estado para avanzarlo: pendiente → en preparación → validado. El progreso se guarda solo en este navegador.</p>
+  <div class="card" style="margin:16px 0">
+    <div class="btn-row" style="justify-content:space-between;margin-bottom:8px"><span class="small" id="dr-count"></span><button class="btn" id="dr-reset" type="button">Reiniciar</button></div>
+    <div class="progress"><span id="dr-bar" style="width:0"></span></div>
+  </div>
+  <div class="grid g3" id="dr-grid"></div>
+  <h2>Métricas que el VC querrá ver</h2>
+  <p class="small muted">Ninguna métrica sin periodo, definición, denominador, fuente y responsable.</p>
+  <div class="grid g3">
+    <div class="card"><h4>Producto</h4><p class="mb0 small">Activación, DAU/WAU/MAU, cohortes, frecuencia, flujos completados, tiempo hasta valor, uso por módulo.</p></div>
+    <div class="card"><h4>Comercial</h4><p class="mb0 small">Organizaciones activas, pilotos, contratos, conversión, ciclo de venta, pipeline ponderado, expansión, churn.</p></div>
+    <div class="card"><h4>Finanzas</h4><p class="mb0 small">MRR, ARR, GMV, take rate, revenue neto, margen bruto, CAC, LTV, payback, burn, runway, caja.</p></div>
+    <div class="card"><h4>Tecnología</h4><p class="mb0 small">Éxito de flujos, precisión, coste por flujo, latencia, disponibilidad, incidentes, rollback, escalamiento humano.</p></div>
+    <div class="card"><h4>Riesgo</h4><p class="mb0 small">Fraude detectado y confirmado, falsos positivos, errores de conciliación, operaciones bloqueadas, incidentes, pérdidas, tiempo de resolución.</p></div>
+  </div>
+</section>
+
+<!-- ================================================================ PLAN -->
+<section class="view" id="view-plan" aria-labelledby="plan-h">
+  <div class="eyebrow">Plan de validación de 90 días</div>
+  <h1 id="plan-h">Convertir afirmaciones en evidencia</h1>
+  <p class="lede">Cada experimento tiene una hipótesis, un criterio de éxito medible, un responsable y un presupuesto <span class="tag t-sup">SUPUESTO</span>. Presupuesto total estimado: <strong id="plan-total"></strong>.</p>
+  <div id="plan-host"></div>
+  <h2>Regla de decisión al día 90</h2>
+  <div class="grid g3">
+    <div class="card"><h4>Continuar</h4><p class="mb0">≥ 4 de 6 criterios: tracker auditado, dolor cuantificado, IP cedida, ≥ 3 pilotos pagados, retención semana 8 ≥ 70%, evaluación técnica aprobada.</p></div>
+    <div class="card"><h4>Cambiar</h4><p class="mb0">Dolor confirmado pero sin pago: cambiar segmento, precio o flujo principal y repetir 60 días.</p></div>
+    <div class="card"><h4>Detener</h4><p class="mb0">Sin dolor cuantificado, sin pago y sin uso recurrente: no levantar capital sobre esta tesis.</p></div>
+  </div>
+</section>
+
+<!-- ================================================================ COMITÉ -->
+<section class="view" id="view-comite" aria-labelledby="ic-h">
+  <div class="eyebrow">Preguntas difíciles del comité de inversión</div>
+  <h1 id="ic-h">24 preguntas, respondidas con datos o declaradas pendientes</h1>
+  <p class="lede">Donde no hay evidencia, la respuesta dice qué documento la resolvería.</p>
+  <div id="ic-list"></div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <img src="assets/paymex-wordmark.png" alt="PAYMEX BTC" width="113" height="16">
+  <span>Pay-Mex-investment · Documento confidencial para evaluación de inversión · No constituye oferta de valores · Cifras simuladas salvo indicación expresa.</span>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/model.js"></script>
+<script src="js/finance.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
